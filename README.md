@@ -23,5 +23,4 @@ I contribute to open-source LLM inference: request routing, prefill/decode disag
 
 ## Also
 
-- [nautilus_trader](https://github.com/nautechsystems/nautilus_trader): 96 merged pull requests
 - LangGraph agents and evals, written up at [vadim.blog](https://vadim.blog)
