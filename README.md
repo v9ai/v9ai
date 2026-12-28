@@ -36,7 +36,7 @@ Two backports of [another contributor's fix](https://github.com/istio/istio/pull
 
 ## In review
 
-50 open pull requests on 2026-12-27 ([live list](https://github.com/search?q=author%3Av9ai+is%3Apr+is%3Aopen&type=pullrequests)).
+51 open pull requests on 2026-12-28 ([live list](https://github.com/search?q=author%3Av9ai+is%3Apr+is%3Aopen&type=pullrequests)).
 
 **[vLLM](https://github.com/vllm-project/vllm)**
 
@@ -89,6 +89,7 @@ Two backports of [another contributor's fix](https://github.com/istio/istio/pull
 - KServe: turn off a KV transfer option in the Nemotron sample that holds decode memory for nothing ([#6977](https://github.com/kserve/kserve/pull/6977))
 - KAITO: score the prefix cache in the default prefill/decode routing. About 45% less prefill work in a test with simulated model servers ([#2665](https://github.com/kaito-project/kaito/pull/2665))
 - Dynamo: publish vLLM KV events in two gpt-oss-120b recipes, carrying over another contributor's closed pull request ([#21519](https://github.com/ai-dynamo/dynamo/pull/21519))
+- Dynamo: the planner's default load forecast follows the load after it changes, so GPUs do not stay on after a drop. 108 GPU hours instead of 139 in a simulated office-hours day ([#21545](https://github.com/ai-dynamo/dynamo/pull/21545))
 - Istio: update the gateway when an `InferencePool` gets or loses a parent Gateway ([#63622](https://github.com/istio/istio/pull/63622))
 - agentgateway: report an error when a model server dies in the middle of an answer ([#5134](https://github.com/agentgateway/agentgateway/pull/5134))
 - agentgateway: retry when no healthy endpoint is found ([#5127](https://github.com/agentgateway/agentgateway/pull/5127))
